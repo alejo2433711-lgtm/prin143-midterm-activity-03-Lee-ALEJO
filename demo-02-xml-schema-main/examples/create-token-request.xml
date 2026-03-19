@@ -1,0 +1,12 @@
+<CreateTokenRequest xmlns="https://www.example.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://www.example.com ../schemas/create-token-request.xsd">
+
+  <CreditCard>
+    <Account>1111111111111111</Account>
+    <CardHolderName>Chezter Alejo</CardHolderName>
+    <ExpirationMonth>8</ExpirationMonth>
+    <ExpirationYear>2031</ExpirationYear>
+  </CreditCard>
+
+</CreateTokenRequest>
